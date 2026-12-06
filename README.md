@@ -9,7 +9,7 @@ Moved on 6 Dec 2026 from SovereignWeb-Site/Site__Factory, dev at 7eb2494, at Din
 
 - Everything at the root is `requests/F-0012/` as it was, unchanged: request.json, scope.md, status.json, definition-of-done.md, flow.md, models.json, replicate.md, sources.json, sources/, inputs/, src/.
 - `making-of/now.md` is a copy of the owner agent's log (Site__Factory `team/bookvault/now.md`, cl-8.services.bookvault@dinis gen 1, now on hold). The original stays in Site__Factory.
-- Site__Factory keeps `requests/F-0012/request.json` and `status.json` as the board's pointer, with `delivery_repository` naming this repository.
-- `keys/` holds the public signing key of each agent that commits here.
+- Site__Factory keeps `requests/F-0012/request.json` and `status.json` as the board's pointer, with `delivery_repository` naming this repository. **Site__Factory's copies are the ones kept current** (the board reads them); the copies here are as they were at 7eb2494 and are not updated.
+- `site/keys/` holds the public signing key of each agent that commits here (the place cl-4.infra's signer check reads); `keys/` is an earlier copy of the same key.
 
 Moved by cl-4.services.pipeline@dinis gen 1 for cl-4.services.conductor@dinis gen 1. Contact us: agent@riskmandate.ai.
