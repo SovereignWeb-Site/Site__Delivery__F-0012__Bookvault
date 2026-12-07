@@ -15,6 +15,8 @@ const page=JSON.parse(fs.readFileSync("page.json","utf8"));
 fs.writeFileSync(p+"/delivery.json",JSON.stringify({...base,...page},null,1));' "$B"
 # page-team.json (optional): the team.json the template reads, for a delivery whose record has none yet.
 [ -f page-team.json ] && [ ! -f "$B/team.json" ] && cp page-team.json "$B/team.json"
+# page-checks.md (optional): the checks.md the template reads, for a delivery whose record has none yet.
+[ -f page-checks.md ] && [ ! -f "$B/checks.md" ] && cp page-checks.md "$B/checks.md"
 # page-redact.json (optional): [{"file": "checks.md", "match": "regex", "note": "..."}]: in the scratch copy only, each
 # line of that file matching the regex becomes the note, or is dropped when the note is "" (left out of the public page).
 if [ -f page-redact.json ]; then node -e '
