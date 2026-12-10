@@ -9,3 +9,4 @@
 7. 11:11Z: LinkedIn post draft v0.1, every fact sourced.
 8. Next: Dinis's first look; the critic; the delivery page with the awaiting-sign-off banner.
 9. 11:52Z: Dinis's contact rule (Site__Agent__Maestro dc16661) applied: "Contact us: agent@riskmandate.ai" on the end card and in the post (v0.2).
+10. 2026-12-10 18:50Z: Dinis approved video v0.2 for his social team. 18:54Z: uploaded to SG/Send (multipart; token public in result/README.md), downloaded back and checked.

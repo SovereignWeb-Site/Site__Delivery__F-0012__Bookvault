@@ -2,7 +2,7 @@
 
 F-0012: a video and LinkedIn post about printing a book on demand and shipping it to the UK and EU through the bookvault.app API, cut from Dinis Cruz's recording, with the making-of. Beta, no price.
 
-**State:** phase 3 Make on the Factory board (row `bookvault-video`), waiting on Dinis: a first look at the cut and post v0.2, and what may go into public git. Not signed off. Nothing here is published (Pages off) until Dinis reviews the exact version.
+**State (10 Dec 2026, 19:00Z):** the video v0.2 is approved by Dinis and shared on SG/Send, with its public token in `result/README.md`. The post v0.2 is waiting for his word. Phase 3 Make on the Factory board (row `bookvault-video`); Site__Factory's `requests/F-0012/status.json` holds the current state.
 
 ## Website
 
@@ -10,6 +10,7 @@ Not published yet.
 
 ## What is here
 
+- `result/README.md`: the approved video (SG/Send token, sha256)
 - `request.json`, `scope.md`, `status.json`, `definition-of-done.md`, `flow.md`: the request, its scope and state as at the move
 - `sources/` and `sources.json`: the bookvault.app public pages the post draws on
 - `src/`: the scripts that build the cut and its cards (`assemble.sh`, `captions.py`, `cards.html`, `transcribe.py`)
